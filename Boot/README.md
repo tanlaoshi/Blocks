@@ -4,10 +4,11 @@
 
 ```text
 Boot/
-  BootPkg/     # UEFI 应用包（DSC/INF/源码）
+  BootPkg/     # 现网 UEFI 应用包（DSC/INF/源码）
+  SimpleBoot/  # 教学极简包：GOP + 装 ELF + 跳转（无串口）；见 SimpleBoot/README.md
   EDK2/        # 裁剪工具包（含 Conf/）
   build.sh     # WORKSPACE=Boot，PACKAGES_PATH=Boot:EDK2，CONF_PATH=EDK2/Conf
-  Build/       # → BOOTX64.EFI
+  Build/       # → BOOTX64.EFI（BootPkg）
 ```
 
 Arm64 / RiscV 入口在 **`Kernel/Hal/<Arch>/`**，不在这里。

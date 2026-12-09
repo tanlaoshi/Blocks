@@ -1,0 +1,37 @@
+[Defines]
+  INF_VERSION                    = 0x00010006
+  BASE_NAME                      = SimpleBoot
+  FILE_GUID                      = A1B2C3D4-E5F6-7890-ABCD-EF1234567890
+  MODULE_TYPE                    = UEFI_APPLICATION
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  SimpleBoot.c
+  GraphicsOutput.c
+  LoadElf.c
+  JumpToPayload.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiBootServicesTableLib
+  UefiRuntimeServicesTableLib
+  UefiApplicationEntryPoint
+  MemoryAllocationLib
+  BaseMemoryLib
+  BaseLib
+  DebugLib
+  PcdLib
+  PrintLib
+  DevicePathLib
+  RegisterFilterLib
+
+[Guids]
+  gEfiFileInfoGuid
+
+[Protocols]
+  gEfiGraphicsOutputProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+  gEfiLoadedImageProtocolGuid

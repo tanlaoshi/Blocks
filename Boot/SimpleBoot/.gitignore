@@ -1,0 +1,7 @@
+Build/
+EspDemo/EFI/BOOT/*.EFI
+EspDemo/Payload.elf
+Payload/*.o
+Payload/Payload.elf
+*.efi
+*.EFI
